@@ -5586,12 +5586,12 @@ a.file-button[href*="wa.me"]>svg:not(.kt-ico svg){display:none}
         el.classList.add('kt-intro-out');
         setTimeout(function(){ if(el.parentNode) el.parentNode.removeChild(el); }, 340);
       }
-      setTimeout(end, 900);
+      setTimeout(end, 3000);
       el.addEventListener('pointerdown', end, {passive:true});
       el.addEventListener('touchstart', end, {passive:true});
       el.addEventListener('wheel', end, {passive:true});
       window.addEventListener('keydown', end, {once:true});
-      setTimeout(function(){ if(el.parentNode) el.parentNode.removeChild(el); }, 2400);
+      setTimeout(function(){ if(el.parentNode) el.parentNode.removeChild(el); }, 4600);
     }
     window.__ktIntro = play;
     play(document.documentElement.lang==='en' ? 'en' : 'ar');
